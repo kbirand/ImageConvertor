@@ -1,0 +1,5 @@
+pillow>=10.0.0
+pillow-heif>=0.15.0
+tqdm>=4.64.0
+pyinstaller>=5.13.0
+tkinterdnd2>=0.3.0
